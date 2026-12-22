@@ -8,12 +8,12 @@ title: Versal Terms & Conditions
   Created by Emmanuel Omokagbo on 10/20/26
   Copyright © 2026 Emmanuel Omokagbo. All rights reserved.
 
-  Final text. Published at https://omokagbo.github.io/versal-terms/ and bundled in the app.
+  Final text. Published at https://omokagbo.github.io/versal-terms/ and bundled in the iPhone and Android apps.
 -->
 
 # Versal Terms & Conditions
 
-**Effective date:** October 20, 2026
+**Effective date:** December 22, 2026
 
 **Developer:** Emmanuel Omokagbo
 
@@ -27,7 +27,7 @@ Versal recommends Bible verses based on how you feel, and lets you read, save, j
 
 ## 2. Your content
 
-Anything you write in Versal, including mood notes and journal entries, belongs to you. It is stored on your device and in your own iCloud, as described in the [Privacy Policy](https://omokagbo.github.io/versal-policy/). You are responsible for what you write and for keeping your own backups, such as an export.
+Anything you write in Versal, including mood notes and journal entries, belongs to you. It is stored on your device, and in your own iCloud (iPhone) or Google account backup (Android), as described in the [Privacy Policy](https://omokagbo.github.io/versal-policy/). You are responsible for what you write and for keeping your own backups, such as an export.
 
 ## 3. Bible text and licenses
 
@@ -43,9 +43,9 @@ Versal is for reflection and encouragement. It is not medical, psychological, co
 
 You may use Versal for personal, non-commercial purposes. You may not reverse engineer, copy or redistribute the app, except as the law allows.
 
-## 6. Notifications and iCloud
+## 6. Notifications, iCloud and backups
 
-Versal sends reminders only if you allow notifications. Syncing through iCloud depends on your Apple ID, iCloud settings and Apple's terms. Versal is not responsible for iCloud availability.
+Versal sends reminders, and remote messages from the developer, only if you allow notifications. Syncing through iCloud (iPhone) depends on your Apple ID, iCloud settings and Apple's terms. Google backup and nearby sync (Android) depend on your Google account, your phone's settings and Google's terms. Versal is not responsible for the availability of iCloud or Google services.
 
 ## 7. No warranty
 
@@ -57,11 +57,11 @@ To the fullest extent the law allows, the developer is not liable for any indire
 
 ## 9. Changes and termination
 
-I may change these terms or the app. The updated terms will show a new effective date. You can stop using Versal at any time by deleting it. Apple's Standard End User License Agreement also applies to your use of Versal.
+I may change these terms or the app. The updated terms will show a new effective date. You can stop using Versal at any time by deleting it. The store's end-user terms also apply to your use of Versal: Apple's Standard End User License Agreement on iPhone, and Google Play's terms on Android.
 
 ## 10. Governing law
 
-These terms are governed by the law that governs Apple's Standard End User License Agreement, as that agreement applies to you.
+These terms are governed by the law that governs the end-user terms of the store you downloaded Versal from, as those terms apply to you.
 
 ## 11. Contact
 

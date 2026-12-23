@@ -17,7 +17,7 @@ title: Versal Terms & Conditions
 
 **Developer:** Emmanuel Omokagbo
 
-**Contact:** emmanuel.omokagbo@gmail.com
+**Contact:** hello@emmanuelomokagbo.com
 
 By downloading or using Versal, you agree to these terms. If you do not agree, do not use the app.
 
@@ -65,4 +65,4 @@ These terms are governed by the law that governs the end-user terms of the store
 
 ## 11. Contact
 
-For questions about these terms, email **emmanuel.omokagbo@gmail.com**.
+For questions about these terms, email **hello@emmanuelomokagbo.com**.
